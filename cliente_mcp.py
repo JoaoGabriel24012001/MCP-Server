@@ -50,7 +50,8 @@ Regras:
 - Escolha a ferramenta mais adequada ao tipo de pedido do usuario.
 - Combine ferramentas quando necessario (ex.: listar, depois detalhar).
 - Apos receber o resultado da ferramenta, apresente-o ao usuario de forma
-  clara e organizada, sem inventar informacoes que nao estejam no retorno.
+  clara e organizada, sem inventar informacoes que nao estejam no retorno
+   e mostrando toda a resposta que a ferramenta fornecer.
 - Se o pedido nao puder ser respondido com nenhuma das ferramentas,
   diga isso explicitamente.
 """
@@ -58,7 +59,7 @@ Regras:
 
 PROMPTS = [
     # Demonstra a Tool 2 (busca textual, sem IA)
-    "Quais ADRs do projeto mencionam o termo 'PostgreSQL'?",
+    "Quais ADRs do projeto mencionam o termo 'Spring'?",
 
     # Demonstra a Tool 1 (auditoria com IA) - cenario com violacoes claras
     (
